@@ -26,7 +26,6 @@
     "url": "https://github.com/IonicaBizau/protocols/issues"
   },
   "homepage": "https://github.com/IonicaBizau/protocols",
-  "dependencies": {},
   "devDependencies": {
     "tester": "^1.4.5"
   },
@@ -42,7 +41,6 @@
     "cli.js",
     "index.js",
     "index.d.ts",
-    "package-lock.json",
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
